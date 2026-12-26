@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T01:12:52.134627+00:00",
+  "last_updated": "2026-12-26T01:04:33.568393+00:00",
   "symbols": [
     {
       "Symbol": "ACGL.US",
@@ -4232,11 +4232,11 @@
       "Subgroup": "Real Estate",
       "TechScore": -5,
       "TechScore_1W": -4,
-      "TechScore_2W": -5,
+      "TechScore_2W": -8,
       "TechScore_3W": -6,
       "TechScore_1M": -9,
       "TechScore_2M": -2,
-      "TechScore_3M": 2,
+      "TechScore_3M": -1,
       "TrendRegime": "Strong Downtrend",
       "MomentumRegime": "Neutral",
       "VolatilityRegime": "Orderly",
@@ -4245,7 +4245,7 @@
       "TrendRegime_3W": "Strong Downtrend",
       "TrendRegime_1M": "Strong Downtrend",
       "MomentumRegime_1W": "Improving",
-      "MomentumRegime_2W": "Neutral",
+      "MomentumRegime_2W": "Accelerating Bearish",
       "MomentumRegime_3W": "Neutral",
       "MomentumRegime_1M": "Accelerating Bearish",
       "VolatilityRegime_1W": "Orderly",
@@ -4565,7 +4565,7 @@
       "TechScore_2W": -1,
       "TechScore_3W": 1,
       "TechScore_1M": 3,
-      "TechScore_2M": 8,
+      "TechScore_2M": 10,
       "TechScore_3M": 8,
       "TrendRegime": "Uptrend",
       "MomentumRegime": "Improving",
